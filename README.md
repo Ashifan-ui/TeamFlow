@@ -89,13 +89,6 @@ The following workflows were tested:
 - Unauthorized task modification and deletion restrictions.
 - MongoDB task status updates.
 
-## Screenshots and Demo
-Add screenshots of:
-- Login page
-- Dashboard
-- My Tasks page
-- MongoDB task collection
-
 ## AI Development Experience – Code0
 Document 3–5 actual Code0 activities here. For each activity, describe:
 1. The development task.
